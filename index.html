@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alpha Studios — Reels &amp; Digital Marketing for Schools and Businesses</title>
+  <meta name="description" content="Alpha Studios is a Bhuparti enterprise producing reels, editing video, managing social media and running ad campaigns for schools and businesses.">
+  <meta name="theme-color" content="#090a0b">
+  <link rel="icon" href="assets/alpha.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/cinema.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="contact.js"></script>
+  <script defer src="journey.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="reel.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.8 4.6c0-1.65 1.6-2.38 3-1.56L21 10.3c1.5.94 1.5 2.46 0 3.4L8.8 20.96c-1.4.82-3 .09-3-1.56z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+    <symbol id="call" viewBox="0 0 24 24"><path d="M7.2 2.8H4a1.8 1.8 0 0 0-1.8 2C3.1 13.7 10.3 21 19.3 21.8a1.8 1.8 0 0 0 2-1.8v-3.2c0-.88-.52-1.54-1.4-1.8l-3.1-1c-.76-.22-1.44-.08-2.03.5l-1.35 1.3a14.5 14.5 0 0 1-5.23-5.25L9.5 9.2c.58-.57.7-1.24.5-2l-1-3.1a1.89 1.89 0 0 0-1.8-1.3Z"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/></symbol>
+    <symbol id="speaker" viewBox="0 0 24 24"><path d="M2 9h4l5-4v14l-5-4H2Z M15 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+    <symbol id="muted" viewBox="0 0 24 24"><path d="M2 9h4l5-4v14l-5-4H2Z M16 9l6 6m0-6-6 6"/></symbol>
+  </svg>
+  <a class="skip" href="#services">Skip to services</a>
+  <header id="header">
+    <div class="nav-bar">
+      <a href="#home" class="brand" aria-label="Alpha Studios home"><span class="alpha-symbol" aria-hidden="true"></span><span class="alpha-type" aria-hidden="true"></span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#services">Services</a>
+        <a href="#schools">Schools</a>
+        <a href="#businesses">Businesses</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="motion" class="glass" aria-label="Pause background videos" title="Pause background videos" hidden><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
+        <button class="button talk glass" data-start>Let’s talk</button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+  <div id="home" class="lens-story">
+   <div class="lens-stage">
+    <section class="hero" aria-label="Studio highlights" aria-roledescription="carousel">
+      <div class="hero-art" aria-hidden="true">
+        <video class="visible" data-clip="lens" poster="assets/cinema.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <video data-clip="campus" poster="assets/films/campus.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+        <video data-clip="coffee" poster="assets/films/coffee.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+      </div>
+      <div class="hero-content wrap">
+        <div class="story" aria-live="polite" aria-atomic="true">
+          <p id="kicker" class="eyebrow">A Bhuparti Enterprise</p>
+          <h1>Stories that<br><em>move people.</em></h1>
+          <p class="subhead">We produce reels, edit films and run digital campaigns for schools and businesses.</p>
+        </div>
+        <div class="actions">
+          <button class="button" data-reel><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Watch showreel</button>
+          <a class="button glass" id="explore" href="#services">Explore services</a>
+        </div>
+      </div>
+      <div class="carousel-controls wrap">
+        <a class="scroll-cue" href="#services"><span aria-hidden="true"></span>Scroll to explore</a>
+        <div class="steppers">
+          <button type="button" class="circle glass" aria-label="Previous highlight"><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+          <div class="pagination" role="group" aria-label="Choose a highlight">
+            <button type="button" aria-label="Studio overview" aria-pressed="true" title="Studio"><img alt="" src="assets/cinema.webp"></button>
+            <button type="button" aria-label="Schools" aria-pressed="false" title="Schools"><img alt="" src="assets/films/campus.webp"></button>
+            <button type="button" aria-label="Businesses" aria-pressed="false" title="Businesses"><img alt="" src="assets/films/coffee.webp"></button>
+          </div>
+          <button type="button" class="circle glass" aria-label="Next highlight"><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </div>
+      <div class="lens-edge" aria-hidden="true"></div>
+    </section>
+    <section class="services block" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">Our <em>services.</em></h2>
+        <div class="service-grid">
+          <button class="service" data-service="production" aria-haspopup="dialog">
+            <img src="assets/production.webp" loading="lazy" alt="" width="1122" height="1402">
+            <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" data-preview="camera"></video>
+            <span>Reel<br>production</span>
+            <i class="circle glass"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></i>
+          </button>
+          <button class="service" data-service="editing" aria-haspopup="dialog">
+            <img src="assets/editing.webp" loading="lazy" alt="" width="1122" height="1402">
+            <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" data-preview="edit"></video>
+            <span>Video<br>editing</span>
+            <i class="circle glass"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></i>
+          </button>
+          <button class="service" data-service="social" aria-haspopup="dialog">
+            <img src="assets/social.webp" loading="lazy" alt="" width="1122" height="1402">
+            <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" data-preview="social"></video>
+            <span>Social media<br>management</span>
+            <i class="circle glass"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></i>
+          </button>
+          <button class="service" data-service="advertising" aria-haspopup="dialog">
+            <img src="assets/advertising.webp" loading="lazy" alt="" width="1122" height="1402">
+            <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" data-preview="launch"></video>
+            <span>Ad<br>campaigns</span>
+            <i class="circle glass"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></i>
+          </button>
+        </div>
+      </div>
+    </section>
+   </div>
+   <div class="lens-distance" aria-hidden="true"></div>
+  </div>
+    <section id="audiences" class="audiences block" aria-labelledby="audience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="audience-title">Who we <em>work with.</em></h2>
+          <div class="switcher" aria-label="Choose your audience" role="group">
+            <button data-audience="schools" aria-controls="schools" aria-pressed="true">Schools</button>
+            <button data-audience="businesses" aria-controls="businesses" aria-pressed="false">Businesses</button>
+          </div>
+        </div>
+      </div>
+      <article class="audience" id="schools" aria-labelledby="school-title">
+        <div class="feature-stage">
+         <div class="feature-panel wrap">
+          <div class="feature-image">
+            <div class="shot">
+              <video data-clip="campus" poster="assets/films/campus.webp" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture role="img" aria-label="Two students talking as they walk between classes"></video>
+              <video class="extra" data-clip="sports" poster="assets/films/sports.webp" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture role="img" aria-label="A sprinter on a running track"></video>
+            </div>
+          </div>
+          <div class="feature-info">
+            <p class="eyebrow">For schools</p>
+            <h3 id="school-title">Give families a feel for <em>your school.</em></h3>
+            <details name="school" open><summary>Admissions campaigns</summary><p>Take families on a campus tour, introduce teachers and invite parents to an open day with targeted ads and a clear enquiry form.</p></details>
+            <details name="school"><summary>School life and events</summary><p>Turn sports days, annual functions and classroom projects into short films and reels. We plan each shoot around your timetable and student permissions.</p></details>
+            <details name="school"><summary>Year-round digital marketing</summary><p>Build a term-by-term calendar for social posts, newsletters and website updates. Keep local search listings current and review parent enquiries alongside each campaign.</p></details>
+            <button class="button dark" data-start="schools">Plan a school project</button>
+          </div>
+         </div>
+         <div class="scene-title wrap" aria-hidden="true">For <em>schools.</em></div>
+        </div>
+      </article>
+      <article class="audience" id="businesses" aria-labelledby="business-title">
+        <div class="feature-stage">
+         <div class="feature-panel wrap">
+          <div class="feature-image">
+            <div class="shot">
+              <video data-clip="coffee" poster="assets/films/coffee.webp" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture role="img" aria-label="A barista creating a pattern in a cup of coffee"></video>
+              <video class="extra" data-clip="set" poster="assets/films/set.webp" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture role="img" aria-label="A photographer setting up a product shoot"></video>
+            </div>
+          </div>
+          <div class="feature-info">
+            <p class="eyebrow">For businesses</p>
+            <h3 id="business-title">Show customers what <em>sets you apart.</em></h3>
+            <details name="business" open><summary>Products and launches</summary><p>Give a new product an introduction with close-ups, a short demonstration and vertical edits for social media.</p></details>
+            <details name="business"><summary>Behind the scenes</summary><p>Introduce your team, film your process and answer customer questions in a recurring series of short, personal reels.</p></details>
+            <details name="business"><summary>Lead generation and retargeting</summary><p>Reach potential customers with search and social ads. Test different messages, follow up with interested audiences and track calls, bookings or sales.</p></details>
+            <button class="button dark" data-start="businesses">Plan a business project</button>
+          </div>
+         </div>
+         <div class="scene-title wrap" aria-hidden="true">For <em>businesses.</em></div>
+        </div>
+      </article>
+    </section>
+    <section class="about block" id="about" aria-labelledby="about-title">
+      <video class="studio-shot" data-clip="studio" poster="assets/films/studio.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+      <div class="wrap about-inner">
+        <p class="eyebrow">About the studio</p>
+        <h2 id="about-title">Behind <em>Alpha.</em></h2>
+        <p>Sometimes the best moment of sports day is a teammate cheering from the sidelines. For a café, it’s the care that goes into the first pour.</p>
+        <p>At Alpha Studios, we look for those moments. We plan the shoot, edit the film and run the campaign for your school or business.</p>
+        <button class="button glass" data-reel><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Watch showreel</button>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="footer-cta">
+        <h2>Let’s <em>talk.</em></h2>
+        <button class="button" data-start>Start a project</button>
+      </div>
+      <div class="imprint">
+        <a class="brand" href="#home" aria-label="Alpha Studios home"><i class="alpha-logo" aria-hidden="true"></i></a>
+        <span>A Bhuparti Enterprise</span>
+        <a href="#home">Back to top</a>
+      </div>
+      <div class="footer-directory">
+        <div class="footer-connect">
+          <h3>Contact</h3>
+          <div class="contacts">
+            <a data-email><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span></span></a>
+            <a data-phone><svg class="icon" aria-hidden="true"><use href="#call"/></svg><span></span></a>
+          </div>
+          <button class="button glass" data-reel><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Watch showreel</button>
+        </div>
+        <div class="shortcuts" role="navigation" aria-label="Footer shortcuts">
+          <div>
+            <h3>Explore</h3>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#schools">Schools</a>
+            <a href="#businesses">Businesses</a>
+            <a href="#about">About the studio</a>
+          </div>
+          <div>
+            <h3>Services</h3>
+            <button data-service="production" aria-haspopup="dialog">Reel production</button>
+            <button data-service="editing" aria-haspopup="dialog">Video editing</button>
+            <button data-service="social" aria-haspopup="dialog">Social media management</button>
+            <button data-service="advertising" aria-haspopup="dialog">Ad campaigns</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <dialog id="service-info" aria-labelledby="detail-name">
+    <button class="circle dismiss" aria-label="Close service details" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="detail-photo"><img alt="" id="detail-img"></div>
+    <div class="dialog-content">
+      <h2 id="detail-name"></h2>
+      <p id="detail-description"></p>
+      <ul id="deliverables"></ul>
+      <button class="button dark" data-start>Discuss this service</button>
+    </div>
+  </dialog>
+  <dialog id="inquiry" aria-labelledby="inquiry-title">
+    <button class="circle dismiss" aria-label="Close project brief" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="dialog-content">
+      <h2 id="inquiry-title">Let’s talk.</h2>
+      <div class="contacts">
+        <a data-email><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span></span></a>
+        <a data-phone><svg class="icon" aria-hidden="true"><use href="#call"/></svg><span></span></a>
+      </div>
+      <form id="brief">
+        <div class="pair">
+          <label>Project for
+            <select name="audience"><option value="schools">A school</option><option value="businesses">A business</option></select>
+          </label>
+          <label>Service
+            <select name="service">
+              <option value="">Help me choose</option>
+              <option value="production">Reel production</option>
+              <option value="editing">Video editing</option>
+              <option value="social">Social media</option>
+              <option value="advertising">Ad campaigns</option>
+              <option value="marketing">Full digital marketing</option>
+            </select>
+          </label>
+        </div>
+        <label>School or business name<input name="organisation" required maxlength="100" autocomplete="organization" placeholder="Organisation name"></label>
+        <label>What do you have in mind?<textarea name="message" rows="4" required maxlength="900" placeholder="Tell us about your goals, location and timing."></textarea></label>
+        <p class="notice" id="notice"></p>
+        <div class="form-actions">
+          <button class="button dark" type="submit" value="copy">Copy project brief</button>
+          <button class="button dark" type="submit" value="draft" hidden>Open email draft</button>
+        </div>
+        <p id="feedback" role="status"></p>
+        <textarea id="copy-by-hand" aria-label="Project brief to copy" readonly hidden rows="5"></textarea>
+      </form>
+    </div>
+  </dialog>
+  <dialog id="reel" aria-labelledby="reel-title">
+    <div class="reel-top"><h2 id="reel-title">Alpha Studios <span>Concept showreel</span></h2>
+      <button class="circle dismiss" aria-label="Close showreel" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <audio id="score" preload="none" src="assets/light-on-film.mp3"></audio>
+    <div id="screen" aria-hidden="true">
+      <video id="montage" muted playsinline preload="none" disablepictureinpicture src="assets/films/montage.mp4"></video>
+      <div data-time="0" class="frame shutter"><img alt="" src="assets/cinema.webp" loading="lazy"></div>
+      <div data-time="1.01" class="frame field"><img alt="" src="assets/hero.webp" loading="lazy"><strong>It starts<br><em>with light.</em></strong></div>
+      <div data-time="2.54" class="frame cut"><img alt="" src="assets/production.webp" loading="lazy"></div>
+      <div data-time="3.05" class="frame field"><img alt="" src="assets/campus.webp" loading="lazy"><strong>First<br><em>friends.</em></strong></div>
+      <div data-time="3.82" class="frame race"><img alt="" src="assets/track.webp" loading="lazy"></div>
+      <div data-time="4.47" class="frame field"><img alt="" src="assets/brew.webp" loading="lazy"><strong>First<br><em>pour.</em></strong></div>
+      <div data-time="5.11" class="frame perfume"><img alt="" src="assets/product.webp" loading="lazy"></div>
+      <div data-time="5.88" class="frame trio"><img alt="" src="assets/production.webp" loading="lazy"><img alt="" src="assets/social.webp" loading="lazy"><img alt="" src="assets/advertising.webp" loading="lazy"></div>
+      <div data-time="6.54" class="frame closing"><strong>Stories that<br><em>move people.</em></strong></div>
+      <div data-time="7.90" class="frame opening"><strong><i class="alpha-logo" role="img" aria-label="Alpha Studios"></i></strong><span>A Bhuparti Enterprise</span></div>
+    </div>
+    <div class="transport">
+      <button aria-label="Pause" id="toggle"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
+      <output id="elapsed" aria-live="off">0:00</output>
+      <input type="range" id="seek" min="0" max="12" step="0.01" value="0" aria-label="Showreel position">
+      <span>0:12</span>
+      <button aria-label="Mute soundtrack" id="sound"><svg class="icon" aria-hidden="true"><use href="#speaker"/></svg></button>
+      <button aria-label="Full screen" id="enlarge"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></button>
+    </div>
+    <p class="sr-only">A concept montage of a film shoot, friends at school, sports day, a café and product campaigns, set to an instrumental score. Stories that move people, by Alpha Studios.</p>
+  </dialog>
+</body>
+</html>
